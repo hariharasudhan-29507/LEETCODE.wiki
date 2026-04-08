@@ -68,3 +68,27 @@ Examples:
 ## Contributing
 
 This is a personal repository. If you would like to suggest improvements, feel free to open an issue or a pull request on [GitHub](https://github.com/hariharasudhan-29507/LEETCODE).
+
+---
+
+## About This Repository
+
+| Field       | Detail                              |
+|-------------|-------------------------------------|
+| Author      | Hariharasudhan A                    |
+| Language    | python                              |
+| Source      | [LeetCode](https://leetcode.com/)   |
+| Status      | Ongoing                             |
+
+Solutions are organized by problem number inside the `Codes/` directory. Each file is named in the format `<problem_number>.<ProblemName>.py`.
+
+---
+
+## Repository Structure
+
+```
+LEETCODE/
+    Codes/          # All solution files
+    README.md       # Project overview
+```
+
